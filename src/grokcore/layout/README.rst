@@ -69,7 +69,7 @@ Let's create now a page that will display their description.
   >>> from grokcore.layout import Page
   >>> class AnimalDisplay(Page):
   ...    grok.name('display')
-  ... 	 grok.context(Interface)
+  ...    grok.context(Interface)
   ...
   ...    def render(self):
   ...        return self.context.description
@@ -93,8 +93,8 @@ with the help of the 'content' method:
   >>> class MammothLayout(Layout):
   ...     grok.context(Mammoth)
   ...
-  ...	  def render(self):
-  ...	      return u'Header. Page: %s. Footer' % self.view.content()
+  ...     def render(self):
+  ...         return u'Header. Page: %s. Footer' % self.view.content()
 
   >>> grok_component('MammothLayout', MammothLayout)
   True
